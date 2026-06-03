@@ -1,0 +1,10 @@
+E:\c#code\Guess The Number\Guess The Number\bin\Debug\Guess The Number.exe.config
+E:\c#code\Guess The Number\Guess The Number\bin\Debug\Guess The Number.exe
+E:\c#code\Guess The Number\Guess The Number\bin\Debug\Guess The Number.pdb
+E:\c#code\Guess The Number\Guess The Number\obj\Debug\Guess The Number.csproj.AssemblyReference.cache
+E:\c#code\Guess The Number\Guess The Number\obj\Debug\Guess_The_Number.Form1.resources
+E:\c#code\Guess The Number\Guess The Number\obj\Debug\Guess_The_Number.Properties.Resources.resources
+E:\c#code\Guess The Number\Guess The Number\obj\Debug\Guess The Number.csproj.GenerateResource.cache
+E:\c#code\Guess The Number\Guess The Number\obj\Debug\Guess The Number.csproj.CoreCompileInputs.cache
+E:\c#code\Guess The Number\Guess The Number\obj\Debug\Guess The Number.exe
+E:\c#code\Guess The Number\Guess The Number\obj\Debug\Guess The Number.pdb
